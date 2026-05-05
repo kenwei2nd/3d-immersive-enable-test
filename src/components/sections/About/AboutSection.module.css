@@ -1,0 +1,72 @@
+.about {
+  min-height: 100vh;
+  padding: var(--space-24) var(--gutter);
+}
+
+.inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.quoteWrap {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+}
+
+.rule {
+  width: 3px;
+  min-height: 100%;
+  align-self: stretch;
+  background: linear-gradient(to bottom, var(--color-violet), var(--color-magenta));
+  flex-shrink: 0;
+}
+
+.quote {
+  max-width: 900px;
+  color: var(--color-ice);
+}
+
+.body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-12);
+  align-items: start;
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+}
+
+.specialisms {
+  border-left: 1px solid var(--color-white-10);
+  padding-left: var(--space-8);
+}
+
+.specialismList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.specialism {
+  color: var(--color-white-60);
+  padding: var(--space-1) 0;
+  border-bottom: 1px solid var(--color-white-10);
+  transition: color 0.3s, padding-left 0.3s;
+}
+
+.specialism:hover {
+  color: var(--color-ice);
+  padding-left: var(--space-2);
+}
+
+@media (max-width: 768px) {
+  .body { grid-template-columns: 1fr; }
+  .specialisms { border-left: none; padding-left: 0; border-top: 1px solid var(--color-white-10); padding-top: var(--space-6); }
+}

@@ -1,0 +1,144 @@
+.contact {
+  min-height: 100vh;
+  padding: var(--space-24) var(--gutter);
+}
+
+.inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-16);
+  align-items: start;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: 600px;
+}
+
+.label {
+  color: var(--color-magenta);
+}
+
+.heading {
+  color: var(--color-ice);
+}
+
+.subline {
+  margin-bottom: var(--space-4);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+.field {
+  position: relative;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--color-white-20);
+  color: var(--color-ice);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  padding: var(--space-2) 0;
+  outline: none;
+  transition: border-color 0.3s;
+  cursor: none;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--color-white-20);
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: var(--color-violet);
+}
+
+.textarea {
+  resize: none;
+}
+
+.submit {
+  align-self: flex-start;
+  margin-top: var(--space-2);
+  background: none;
+  border: 1px solid var(--color-violet);
+  color: var(--color-ice);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  padding: 0.875rem 2.5rem;
+  cursor: none;
+  transition: background 0.3s, border-color 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.submit::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--color-violet);
+  transform: translateX(-100%);
+  transition: transform 0.4s var(--ease-out-expo);
+}
+
+.submit:hover::before {
+  transform: translateX(0);
+}
+
+.submit span {
+  position: relative;
+  z-index: 1;
+}
+
+.confirmation {
+  padding: var(--space-6) 0;
+  border-left: 3px solid var(--color-violet);
+  padding-left: var(--space-4);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding-top: var(--space-4);
+  min-width: 240px;
+}
+
+.infoBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.infoLink {
+  color: var(--color-ice);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.infoLink:hover {
+  color: var(--color-violet);
+}
+
+@media (max-width: 768px) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+}
